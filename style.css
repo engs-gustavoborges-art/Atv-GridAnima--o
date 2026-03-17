@@ -61,3 +61,43 @@ aside li:hover {
   color: white;
   transform: translateX(5px);
 }
+
+@keyframes aparecerTopo {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+header {
+  grid-area: header;
+  background: #ee4300;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  animation: aparecerTopo 1s ease-out;
+}
+
+@keyframes zoomEntrada {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+main {
+  grid-area: content;
+  padding: 20px;
+
+  animation: zoomEntrada 0.8s ease-in;
+}
